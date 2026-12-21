@@ -17,7 +17,7 @@ The model uses historical market data to estimate return distributions, volatili
 
 - Analyse historical Nifty 50 market data.
 - Calculate daily logarithmic returns and annualized volatility.
-- Simulate 2,000 potential price paths over 252 trading days.
+- Simulate 1,000 potential price paths over 252 trading days.
 - Estimate the probability of investment profit and loss.
 - Calculate Value at Risk (VaR) and Conditional Value at Risk (CVaR).
 - Validate simulation results using Python assertions.
@@ -38,7 +38,7 @@ The model uses historical market data to estimate return distributions, volatili
 |---|---|
 | Market Index | Nifty 50 |
 | Initial Investment | INR 100,000 |
-| Simulations | 2,000 |
+| Simulations | 1,000 |
 | Trading Days | 252 |
 | Confidence Level | 95% |
 | Random Seed | 42 |
@@ -68,7 +68,15 @@ Install the required dependencies:
 `pip install -r requirements.txt`
 
 Launch Jupyter Notebook, open `Monte_Carlo_Simulation.ipynb` and execute all cells sequentially.
+## Project Visualizations
 
+### Monte Carlo Price Simulation
+
+![Monte Carlo Simulation](monte_carlo_paths.png)
+
+### Portfolio Risk Distribution
+
+![Risk Distribution](risk_distribution.png)
 ## Model Limitations
 
 - Assumes normally distributed and independent logarithmic returns.
